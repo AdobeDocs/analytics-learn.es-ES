@@ -38,6 +38,6 @@ ht-degree: 52%
 
 Aprenda cómo [!DNL Data Warehouse] puede entregar informes en el formato de archivo Tableau Data Extract (TDE) para permitirle democratizar y combinar datos de fuera de Adobe Analytics.
 
->[!VIDEO](https://video.tv.adobe.com/v/341449/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507429/?captions=spa&quality=12&learn=on)
 
 Para obtener más información acerca de esta funcionalidad, consulte la [documentación](https://experienceleague.adobe.com/es/docs/analytics/export/data-warehouse/t-tableau).

@@ -35,4 +35,4 @@ ht-degree: 100%
 
 Además de los datos recopilados en cada página, tiene otros datos que deben recopilarse en páginas específicas. En este vídeo se muestra cómo combinar esos datos con la información de cada página y enviarlos a Adobe Analytics.
 
->[!VIDEO](https://video.tv.adobe.com/v/28770/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507497/?captions=spa&quality=12&learn=on)

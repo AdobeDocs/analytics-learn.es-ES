@@ -46,4 +46,4 @@ ht-degree: 100%
 
 [!DNL Accent Group], el minorista de calzado más importante de Australia, aumenta sus ventas y conversiones al ofrecer una buena experiencia del cliente en puntos de contacto físicos y digitales. Descubra de qué forma [!DNL Accent Group] utiliza Adobe Experience Cloud para crear experiencias digitales sin fisuras.
 
->[!VIDEO](https://video.tv.adobe.com/v/31505/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507263/?captions=spa&quality=12&learn=on)

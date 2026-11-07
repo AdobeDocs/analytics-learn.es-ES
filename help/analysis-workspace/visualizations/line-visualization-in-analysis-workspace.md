@@ -41,6 +41,6 @@ ht-degree: 100%
 
 La visualización de línea ilustra las métricas a lo largo de un periodo de tendencias. La configuración de visualización permite personalizar el aspecto visual de cada línea e incluye ajustes para Mostrar ejes X/Y, Mostrar etiquetas mín./máx. y Mostrar línea de tendencia.
 
->[!VIDEO](https://video.tv.adobe.com/v/40384/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507402/?captions=spa&quality=12&learn=on)
 
 Obtenga más información en la [documentación](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/visualizations/line.html?lang=es).

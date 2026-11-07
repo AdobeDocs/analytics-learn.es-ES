@@ -42,6 +42,6 @@ ht-degree: 16%
 
 Obtenga información sobre el informe en tiempo real en Adobe Analytics, incluido cómo configurarlo para su análisis.
 
->[!VIDEO](https://video.tv.adobe.com/v/25454/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507451/?captions=spa&quality=12&learn=on)
 
 Para obtener más información, consulte la [documentación](https://experienceleague.adobe.com/docs/analytics/components/real-time-reporting/realtime.html?lang=es).

@@ -40,6 +40,6 @@ ht-degree: 100%
 
 La opción Descargar elementos como CSV permite descargar hasta 50 000 elementos para una dimensión en una tabla de forma libre, con segmentos y filtros aplicados. Aunque la IU seguirá mostrando hasta 400 elementos antes de la paginación, esta opción le permite acceder a más filas de datos fuera de Analysis Workspace.
 
->[!VIDEO](https://video.tv.adobe.com/v/40385/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507365/?captions=spa&quality=12&learn=on)
 
 Obtenga más información en la [documentación](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/curate-share/download-send.html?lang=es).
