@@ -33,4 +33,4 @@ ht-degree: 47%
 
 Los operadores de segmento &quot;es igual a cualquiera de&quot; y &quot;no es igual a ninguno de&quot; se pueden utilizar para filtrar a una lista de elementos específicos, en lugar de utilizar varias instrucciones OR &quot;contiene algo de&quot;. El uso de estos operadores en lugar de &quot;contiene algo de&quot; también ayudará a mejorar la velocidad de las consultas. Para obtener documentación detallada, visite [Operadores de comparación para segmentos](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segment-reference/seg-operators.html?lang=es){target="_blank"}.
 
->[!VIDEO](https://video.tv.adobe.com/v/32960/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507285/?captions=spa&quality=12&learn=on)

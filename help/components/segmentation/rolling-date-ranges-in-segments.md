@@ -35,4 +35,4 @@ ht-degree: 20%
 
 En este vídeo, aprenderá a utilizar intervalos de fechas móviles en segmentos, lo que le permite crear segmentos como &quot;personas que compraron en la última semana&quot; o &quot;personas que visitaron mi sitio en los últimos 60 días&quot;. Para obtener documentación detallada que muestra cómo crear intervalos de fechas móviles que puede usar en sus segmentos, visite [Crear intervalos de fechas personalizados](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/components/calendar-date-ranges/custom-date-ranges.html?lang=es).
 
->[!VIDEO](https://video.tv.adobe.com/v/25403/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507611/?captions=spa&quality=12&learn=on)

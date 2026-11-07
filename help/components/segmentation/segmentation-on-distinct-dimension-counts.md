@@ -28,4 +28,4 @@ ht-degree: 17%
 
 Los operadores de recuento distintos del generador de segmentos le permiten segmentar según el número de elementos únicos dentro de cualquier dimensión. Filtre por las visitas en las que se vieron más de cinco páginas o las visitas en las que se compraron varios productos dentro de un único pedido, etc. Para obtener documentación detallada, visite [Operadores de comparación para segmentos](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segment-reference/seg-operators.html?lang=es).
 
->[!VIDEO](https://video.tv.adobe.com/v/27257/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507441/?captions=spa&quality=12&learn=on)

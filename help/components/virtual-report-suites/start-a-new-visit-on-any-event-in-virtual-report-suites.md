@@ -32,4 +32,4 @@ ht-degree: 0%
 
 Este vídeo muestra cómo utilizar eventos para almacenar en déclencheur el comienzo de una nueva visita en Adobe Analytics mediante la configuración de visitas de un grupo de informes virtuales.
 
->[!VIDEO](https://video.tv.adobe.com/v/23129/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507547/?captions=spa&quality=12&learn=on)
